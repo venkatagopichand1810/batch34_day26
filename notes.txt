@@ -1,0 +1,19 @@
+In order maintain the state in react,  we have to use hooks concept
+
+
+Hooks are a special funtions that allows us to implement different features 
+
+1) useState hook-> to maintain the state of the application, we can able to change the data
+2) useEffect hoook -> we can do the api calls
+3) useContext hook-> we can avoid the prop drilling disadvantages 
+4) useRef -> in the forms
+5) useMemo -> to use increase the peformance of the app 
+6) useCallback
+7) useReducer 
+8) memo 
+9) forward Ref 
+
+
+state is nothing but data that belongs to the component, and based  
+up on the user interactoin the data may change over the time and it will update the 
+ui automatically

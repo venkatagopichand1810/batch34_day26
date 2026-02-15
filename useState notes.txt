@@ -1,0 +1,17 @@
+
+
+import {usestate } from react
+
+const[stateVariable, setStateVariable] = usestate(initialValue);
+
+
+stateVariable = current value 
+setStateVariable = funtion to update the state value 
+initialValue = starting value
+
+
+
+stateless -> we cant update or change value -> props
+statefull -> we can able update the value -> hook -> useState
+
+
